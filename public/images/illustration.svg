@@ -1,0 +1,19 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 260" fill="none">
+  <!-- Blood bag -->
+  <rect x="345" y="15" width="85" height="105" rx="12" fill="#FFFFFF" stroke="#B91C36" stroke-width="4"></rect>
+  <path d="M370 15 V5 H405 V15" stroke="#B91C36" stroke-width="4"></path>
+  <path d="M365 55 H410 V100 H365Z" fill="#B91C36" opacity=".15"></path>
+  <path d="M387 120 V155" stroke="#B91C36" stroke-width="4"></path>
+  
+  <!-- Blood drop -->
+  <path d="M387 165 C377 180 370 188 370 198 A17 17 0 0 0 404 198 C404 188 397 180 387 165Z" fill="#B91C36"></path>
+
+  <!-- Heartbeat line -->
+  <path d="M25 180 H125 L150 180 L175 130 L200 220 L230 85 L260 180 H330" stroke="#B91C36" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path>
+
+  <!-- Decorative pulse circles -->
+  <circle cx="110" cy="65" r="12" fill="#B91C36" opacity=".15"></circle>
+  <circle cx="300" cy="45" r="8" fill="#B91C36" opacity=".2"></circle>
+  <circle cx="460" cy="205" r="15" fill="#B91C36" opacity=".12"></circle>
+</svg>
